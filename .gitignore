@@ -1,0 +1,20 @@
+# Datos y binarios locales de PocketBase (nunca subir datos de pacientes)
+backend/pb_data/
+backend/pocketbase-win/
+backend/pocketbase*
+*.db
+*.db-shm
+*.db-wal
+
+# Notas privadas, credenciales de prueba y detalles del servidor
+*.local.md
+.env
+.env.*
+
+# Configuración local del editor / Claude Code
+.claude/
+
+# Sistema
+Thumbs.db
+desktop.ini
+.DS_Store

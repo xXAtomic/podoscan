@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>PodoScan — Fichas podológicas</title>
+<meta name="theme-color" content="#0f7c80">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="apple-mobile-web-app-title" content="PodoScan">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" type="image/png" href="icons/icon-192.png">
+<link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+<link rel="stylesheet" href="styles.css?v=dev">
+</head>
+<body class="logged-out">
+<header class="top">
+  <a class="brand" href="#/">🦶 PodoScan</a>
+  <nav id="nav">
+    <a href="#/" data-r=""><span class="ico">👥</span><span>Pacientes</span></a>
+    <a href="#/agenda" data-r="agenda"><span class="ico">📅</span><span>Controles</span></a>
+    <a href="#/asistente" data-r="asistente"><span class="ico">🔎</span><span>Asistente</span></a>
+    <a href="#/conocimiento" data-r="conocimiento"><span class="ico">📚</span><span>Base clínica</span></a>
+    <a href="#/ajustes" data-r="ajustes"><span class="ico">⚙️</span><span>Ajustes</span></a>
+  </nav>
+  <div class="hdr-r">
+    <button id="installBtn" class="primary" hidden>Instalar app</button>
+    <span id="who" class="small muted"></span>
+    <button id="logoutBtn" title="Cerrar sesión">Salir</button>
+  </div>
+</header>
+<div id="offline" class="offline" hidden>Sin conexión a internet: los cambios no se pueden guardar hasta que vuelva la conexión.</div>
+<main id="app"></main>
+<script src="kb.js?v=dev"></script>
+<script src="app.js?v=dev"></script>
+</body>
+</html>
